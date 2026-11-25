@@ -103,4 +103,8 @@ node --test scripts/catalog-integrity.test.mjs
 
 ---
 
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 *AdventureNLearn · Permit Harbor · built in public*
