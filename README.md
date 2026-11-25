@@ -23,7 +23,7 @@ Guidance only — not a city login, not legal advice, and not a finished verific
 
 **Bottom line:** the map of *names and jurisdictions* is the durable work. The *click-through URL* for most non-core desks is a starting hint, not a certified login path. Treat factory links as research seeds until verified.
 
-This catalog is **locked** to the 2026-08-18 live snapshot. App shell lives in private `AdventureNLearn/PermitHelper`.
+This catalog is **locked** to the 2026-08-18 live snapshot.
 
 ---
 
