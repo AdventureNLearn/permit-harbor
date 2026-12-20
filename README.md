@@ -105,6 +105,8 @@ node --test scripts/catalog-integrity.test.mjs
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0) for eligible original tooling; retained MIT grants: [LICENSE](LICENSE).
+
+MITNC-1.0 applies only to eligible original software and technical tooling to the extent AdventureNLearn holds relicensing rights. The locked catalog, catalog records, Census-derived data, contributor-owned material, upstream licenses and third-party notices retain their existing rights and permissions. Previously granted MIT rights remain unaffected. Existing compliance disclaimers, accuracy classifications, confidentiality obligations and the locked snapshot policy remain unchanged. This licensing-only exception does not authorize catalog changes or deployment.
 
 *AdventureNLearn · Permit Harbor · built in public*
